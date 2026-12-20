@@ -17,8 +17,8 @@ To write a java  program that removes all nodes from a linked list whose value m
 ```
 /*
 program that removes all nodes from a linked list whose value matches a given integer (val) and returns the new head of the modified linked list.
-Developed by: Kshira K
-RegisterNumber:  212224040166
+Developed by: Sangeetha S
+RegisterNumber:  212224040287
 */
 ```
 ```
