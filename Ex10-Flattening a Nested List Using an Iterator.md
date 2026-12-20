@@ -15,8 +15,8 @@ To design and implement a class NestedIterator that flattens a nested list of in
 ```
 /*
 Program to find Flattening a Nested List Using an Iterator
-Developed by: Kshira K
-RegisterNumber:  212224040166
+Developed by: Sangeetha S
+RegisterNumber:  212224040287
 */
 
 import java.util.*;
