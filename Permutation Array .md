@@ -18,8 +18,8 @@ The task is to return the maximum size among all such sets.
 ```
 /*
 Program to find the Longest Length of Nested Set in a Permutation Array
-Developed by: Kshira K
-RegisterNumber:  212224040166
+Developed by: Sangeetha S
+RegisterNumber:  212224040287
 */
 ```
 ```
