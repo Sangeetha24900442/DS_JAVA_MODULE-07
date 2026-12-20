@@ -16,8 +16,8 @@ Display the rotated linked list.
 ```
 /*
 Program to  Right Rotation LinkedList
-Developed by: Kshira K
-RegisterNumber:  212224040166
+Developed by: Sangeetha S
+RegisterNumber:  212224040287
 */
 
 import java.util.Scanner;
